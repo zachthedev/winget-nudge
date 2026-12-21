@@ -22,18 +22,18 @@
       },
       "WixToolset.Dtf.CustomAction": {
         "type": "Direct",
-        "requested": "[7.0.0, )",
-        "resolved": "7.0.0",
-        "contentHash": "M7ifcrEcC/165Y/Z3VUl+8UDIAOj5veX2fW2O1rZApDo1++qCn7LR/l5en5o3T+6hAWVdUgSRusmI4At7lx3uQ==",
+        "requested": "[7.0.1, )",
+        "resolved": "7.0.1",
+        "contentHash": "JO624knOS/pkokRuxhPBKtEURTYUqpn2VpC6lwzRQO2OuzyKxNrDb4U7wY/EqvTo3E7gbMLtHQiMMZ8Yf7DrCw==",
         "dependencies": {
-          "WixToolset.Dtf.WindowsInstaller": "7.0.0"
+          "WixToolset.Dtf.WindowsInstaller": "7.0.1"
         }
       },
       "WixToolset.Dtf.WindowsInstaller": {
         "type": "Direct",
-        "requested": "[7.0.0, )",
-        "resolved": "7.0.0",
-        "contentHash": "DYs5lAsjbq91q+JMFWI5EhNAJ5AlC3c3x6gDlVgWWs9bB13GQEXlVM7KAOcmh9mebbm0uwwrvmc6ArPW5BLZcQ=="
+        "requested": "[7.0.1, )",
+        "resolved": "7.0.1",
+        "contentHash": "uUGH8rP0STvIvnXvp3gdE0B9u8sY0XIiBJ/MdYd0bluJWbXSpm3dvgkjlvi3MPVnQN9FrTGdRuPBs+RhwL/3Ug=="
       },
       "Microsoft.NETFramework.ReferenceAssemblies.net472": {
         "type": "Transitive",
